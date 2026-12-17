@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: peti-entel-2028-2031
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=604800
